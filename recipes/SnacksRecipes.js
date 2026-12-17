@@ -23,6 +23,12 @@ export const Snacks = [
     id: 'Energyball',
     title: 'Energyball',
     detailsFile: 'recipes/Snacks/Energy.html'
+  },
+  {
+    id: 'Samosa',
+    title: 'Samosa',
+    detailsFile: 'recipes/Snacks/Samosa.html'
   }
+
 
 ];
